@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.cdsapirc
+data/boundaries/download/
+# Household answers are private: never publish them.
+data/survey/raw/

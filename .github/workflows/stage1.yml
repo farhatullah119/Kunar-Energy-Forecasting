@@ -1,0 +1,23 @@
+name: Stage 1 - collect data
+on:
+  workflow_dispatch:   # runs only when you press "Run workflow"
+permissions:
+  contents: write      # lets the job save the dataset to this repository
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tests/test_stage1.py
+      - run: python src/stage1_weather.py
+      - name: Save dataset
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Add Stage 1 dataset"
+          git push
