@@ -1,0 +1,6 @@
+variable,expected_days,missing_days,duplicate_dates,out_of_range,unusual_values_flagged
+T2M,4018,0,0,0,0
+RH2M,4018,0,0,0,0
+WS10M,4018,0,0,0,7
+PRECTOTCORR,4018,0,0,0,368
+ALLSKY_SFC_SW_DWN,4018,0,0,0,4
