@@ -1,0 +1,8 @@
+model,MAE,RMSE,R2,skill_vs_climatology,DM_p_vs_climatology
+Climatology,0.285,0.3789,0.9479,0.0,
+Ridge (solar),0.3006,0.3868,0.9457,-0.0206,0.2548
+Random forest (solar),0.31,0.3964,0.9429,-0.046,0.0291
+XGBoost (solar),0.3049,0.3902,0.9447,-0.0297,0.0978
+Ridge (solar+weather),0.2988,0.3861,0.9459,-0.0189,0.2816
+Random forest (solar+weather),0.3188,0.4115,0.9385,-0.0859,0.0009
+XGBoost (solar+weather),0.3004,0.3874,0.9455,-0.0224,0.1882

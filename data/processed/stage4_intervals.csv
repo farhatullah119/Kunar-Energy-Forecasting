@@ -1,0 +1,15 @@
+model,nominal,coverage,mean_width
+Climatology,0.8,0.7917,0.9044
+Climatology,0.9,0.9,1.237
+Ridge (solar),0.8,0.8167,0.9333
+Ridge (solar),0.9,0.8917,1.2751
+Random forest (solar),0.8,0.8083,0.9626
+Random forest (solar),0.9,0.9083,1.3308
+XGBoost (solar),0.8,0.8,0.9068
+XGBoost (solar),0.9,0.8833,1.2533
+Ridge (solar+weather),0.8,0.8,0.9165
+Ridge (solar+weather),0.9,0.8833,1.2621
+Random forest (solar+weather),0.8,0.8,0.9506
+Random forest (solar+weather),0.9,0.9,1.3554
+XGBoost (solar+weather),0.8,0.7833,0.8862
+XGBoost (solar+weather),0.9,0.8833,1.2279

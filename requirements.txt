@@ -7,3 +7,5 @@ pyogrio
 matplotlib
 scipy
 statsmodels
+scikit-learn
+xgboost

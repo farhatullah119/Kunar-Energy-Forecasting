@@ -1,0 +1,5 @@
+model,max_depth,min_samples_leaf,learning_rate,n_estimators
+Random forest (solar),2,5.0,,
+XGBoost (solar),2,,0.01,75.0
+Random forest (solar+weather),4,5.0,,
+XGBoost (solar+weather),2,,0.01,25.0
