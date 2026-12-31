@@ -5,3 +5,5 @@ geopandas>=1.0
 shapely>=2.0
 pyogrio
 matplotlib
+scipy
+statsmodels

@@ -14,6 +14,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python tests/test_stage1.py
       - run: python src/stage1_weather.py
+      - run: python src/stage1b_long_solar.py
       - name: Save dataset
         run: |
           git config user.name "github-actions[bot]"
