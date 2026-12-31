@@ -1,0 +1,17 @@
+model,nominal,method,coverage,mean_width,interval_score,lowest_month_coverage
+Climatology,0.8,pooled,0.7917,0.9044,1.3692,0.4
+Climatology,0.8,month-scaled,0.7917,0.953,1.3467,0.4
+Climatology,0.9,pooled,0.9,1.237,1.6751,0.7
+Climatology,0.9,month-scaled,0.925,1.3956,1.7526,0.8
+Seasonal naive,0.8,pooled,0.8167,1.3002,1.9014,0.5
+Seasonal naive,0.8,month-scaled,0.8167,1.3934,1.8967,0.5
+Seasonal naive,0.9,pooled,0.8833,1.6144,2.3294,0.7
+Seasonal naive,0.9,month-scaled,0.9,1.8028,2.2582,0.7
+Holt-Winters,0.8,pooled,0.8,0.9039,1.3768,0.5
+Holt-Winters,0.8,month-scaled,0.8333,0.9835,1.3685,0.6
+Holt-Winters,0.9,pooled,0.9,1.2224,1.6869,0.8
+Holt-Winters,0.9,month-scaled,0.9167,1.337,1.744,0.8
+SARIMA,0.8,pooled,0.8,0.9084,1.377,0.4
+SARIMA,0.8,month-scaled,0.825,0.9452,1.3682,0.4
+SARIMA,0.9,pooled,0.8917,1.2501,1.6979,0.7
+SARIMA,0.9,month-scaled,0.925,1.3967,1.7506,0.8

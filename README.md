@@ -23,6 +23,6 @@ Solar radiation is sunlight reaching the ground, **not** electricity generated.
 - [x] Stage 1 code, survey draft, source list
 - [x] Stage 1 dataset downloaded; completeness and range checks passed (not yet compared with ground stations or ERA5)
 - [x] Stage 2 data cleaning and exploration (docs/stage2_findings.md)
-- [ ] Stage 3 baseline and statistical models
+- [x] Stage 3 baseline and statistical models (docs/stage3_findings.md)
 - [ ] Stage 4 machine learning models and uncertainty
 - [ ] Stage 5 paper
