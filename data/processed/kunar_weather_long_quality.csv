@@ -1,0 +1,5 @@
+variable,expected_days,missing_days,duplicate_dates,out_of_range,unusual_values_flagged
+T2M,9131,0,0,0,0
+RH2M,9131,0,0,0,0
+WS10M,9131,0,0,0,13
+PRECTOTCORR,9131,0,0,0,954
