@@ -1,0 +1,2 @@
+variable,expected_days,missing_days,duplicate_dates,out_of_range,unusual_values_flagged
+ALLSKY_SFC_SW_DWN,9131,0,0,0,15
